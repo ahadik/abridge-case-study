@@ -1,0 +1,67 @@
+DOCTOR: Good morning, Mr. Johnson. I'm Dr. Smith. What brings you in today?
+
+PATIENT: Well, doc, I've been having this chest pain for the past few hours. It started when I was mowing the lawn this morning.
+
+DOCTOR: I see. Can you describe the pain for me? What does it feel like?
+
+PATIENT: It's like a pressure, kind of heavy feeling in my chest. It's worse when I'm active, like when I was mowing.
+
+DOCTOR: And does it radiate anywhere? Down your arms, to your jaw, or back?
+
+PATIENT: Yeah, it goes down my left arm a bit. And I feel a bit short of breath too.
+
+DOCTOR: How long have you been having these symptoms?
+
+PATIENT: About 4 hours now. It's been pretty constant.
+
+DOCTOR: Any other symptoms? Nausea, sweating, dizziness?
+
+PATIENT: I did feel a bit nauseous earlier, and I've been sweating more than usual.
+
+DOCTOR: Let me ask about your risk factors. Do you have any family history of heart disease?
+
+PATIENT: My father had a heart attack when he was 55.
+
+DOCTOR: And how old are you?
+
+PATIENT: I'm 58.
+
+DOCTOR: Do you have any medical conditions? Diabetes, high blood pressure, high cholesterol?
+
+PATIENT: I have high blood pressure and high cholesterol. Been on medication for both for about 5 years.
+
+DOCTOR: Do you smoke?
+
+PATIENT: I quit about 2 years ago. Smoked for 30 years before that.
+
+DOCTOR: Let me examine you and then we'll do some tests. Based on what you're telling me, I'm concerned this could be cardiac-related.
+
+[Physical examination and ECG performed]
+
+DOCTOR: The ECG shows some ST-segment changes that are concerning. Let me order some blood work, including troponin levels.
+
+PATIENT: What does that mean, doc?
+
+DOCTOR: The ECG and your symptoms suggest we need to rule out a heart attack. I'm going to calculate your HEART score to help determine the best course of action.
+
+PATIENT: What's a HEART score?
+
+DOCTOR: It's a tool we use to assess the risk of major adverse cardiac events. Let me go through it with you:
+
+Based on your history - the chest pain that's worse with exertion and radiates to your left arm - that's highly suspicious, so that's 2 points.
+
+Your ECG shows ST-segment changes, which is also concerning, so that's another 2 points.
+
+You're 58 years old, which gives you 1 point.
+
+For risk factors, you have high blood pressure, high cholesterol, family history, and a history of smoking - that's 2 points.
+
+We'll need to wait for the troponin results, but given your presentation, I'm concerned this could be acute coronary syndrome.
+
+PATIENT: So what happens next?
+
+DOCTOR: Given your HEART score is at least 7 out of 10, and your symptoms and ECG findings, I'm recommending immediate transfer to the cardiac catheterization lab for further evaluation. This is a high-risk presentation that requires urgent intervention.
+
+PATIENT: Should I be worried?
+
+DOCTOR: We're taking this very seriously because of the combination of your symptoms, ECG findings, and risk factors. The HEART score helps us make evidence-based decisions, and yours indicates a high probability of a significant cardiac event. We're going to act quickly to get you the care you need.

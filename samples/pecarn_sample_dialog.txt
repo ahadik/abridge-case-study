@@ -1,0 +1,59 @@
+DOCTOR: Hi there, I’m Dr. Patel. I understand your child had a head injury today?
+
+PARENT: Yes, my son, Ethan, is 7. He fell off the monkey bars at school about an hour ago.
+
+DOCTOR: I see. Can you tell me exactly what happened?
+
+PARENT: He was climbing, slipped, and hit his head on the ground. He cried right away, but there was no loss of consciousness.
+
+DOCTOR: Good to know. Did he vomit afterwards?
+
+PARENT: No vomiting.
+
+DOCTOR: Has he been acting normally since then?
+
+PARENT: Pretty much, though he’s a little quieter than usual.
+
+DOCTOR: Any complaints of a severe headache?
+
+PARENT: He says his head hurts, but not “really bad,” according to him.
+
+DOCTOR: Any seizures, vision changes, or trouble walking?
+
+PARENT: No, nothing like that.
+
+DOCTOR: Okay, I’m going to go through something called the PECARN decision rule. It helps us figure out whether kids with head injuries need a CT scan. Let’s go step-by-step.
+
+DOCTOR: First, any signs of altered mental status — confusion, repeated questioning, lethargy?
+
+PARENT: No.
+
+DOCTOR: Second, any signs of a basilar skull fracture — bruising around the eyes or behind the ears, clear fluid from nose or ears?
+
+PARENT: No, none of that.
+
+DOCTOR: Third, was the mechanism of injury severe? For example, a fall more than 5 feet, high-speed car crash, or hit by a high-impact object?
+
+PARENT: He fell from the top of the monkey bars, which is about 6 feet high.
+
+DOCTOR: That does meet the severe mechanism criteria. Next, did he lose consciousness at any point?
+
+PARENT: No.
+
+DOCTOR: Any episodes of vomiting?
+
+PARENT: No.
+
+DOCTOR: Is the headache worsening or severe?
+
+PARENT: No, he says it’s mild.
+
+DOCTOR: Based on PECARN, for children aged 2–18, a severe mechanism without other high-risk signs puts him in an intermediate risk group. In this case, we can either observe him here for several hours or do a CT scan now.
+
+PARENT: What would you recommend?
+
+DOCTOR: Given that he’s otherwise acting normally, has no loss of consciousness, no vomiting, and no neurological symptoms, I would suggest observation here in the emergency department for the next 4–6 hours. If anything changes — worsening headache, vomiting, confusion — we’d move to a CT scan right away.
+
+PARENT: That sounds reasonable.
+
+DOCTOR: Great, let’s keep a close eye on him and make sure he stays stable.

@@ -1,0 +1,7 @@
+# Copy this file to .env and fill in your OpenAI API key
+
+# OpenAI API Configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Server Configuration (optional)
+PORT=5000

@@ -1,0 +1,59 @@
+DOCTOR: Good afternoon, I’m Dr. Lee. I understand you’ve been having some sudden symptoms today?
+
+PATIENT: Yes, about an hour ago I noticed my right arm felt weak, and my speech was slurred.
+
+DOCTOR: Did these symptoms come on suddenly or gradually?
+
+PATIENT: Suddenly.
+
+DOCTOR: Any headache, dizziness, or vision changes?
+
+PATIENT: No headache, but I do feel a bit off balance.
+
+DOCTOR: I’m going to go through the NIH Stroke Scale. It’s a standardized way to assess the severity of a possible stroke. I’ll explain each step as we go.
+
+DOCTOR: First, level of consciousness — can you tell me your age and the month we’re in?
+
+PATIENT: I’m 65, and it’s March.
+
+DOCTOR: Perfect. Next, I’ll ask you to open and close your eyes, then squeeze my hand.
+
+PATIENT: [Performs task]
+
+DOCTOR: Great. Now, I’m checking your visual fields — please look at my nose and tell me when you see my fingers move.
+
+PATIENT: [Responds appropriately on left, misses on right side]
+
+DOCTOR: I’m noting a partial visual field loss on the right. Now, facial palsy — please smile and show your teeth.
+
+PATIENT: [Right side of face droops]
+
+DOCTOR: Mild droop noted on the right. Arm motor function — hold both arms out, palms up, and keep them there.
+
+PATIENT: [Right arm drifts down within 10 seconds]
+
+DOCTOR: Right arm weakness noted. Leg motor function — lift each leg one at a time and hold it.
+
+PATIENT: [Right leg drifts down slowly]
+
+DOCTOR: Sensory check — do you feel this light touch equally on both sides?
+
+PATIENT: Feels less on the right.
+
+DOCTOR: Language — please describe this picture for me.
+
+PATIENT: [Speech slightly slurred, gets main idea]
+
+DOCTOR: Dysarthria noted but still understandable. Now, I’ll ask you to read these sentences aloud.
+
+PATIENT: [Reads with mild slurring]
+
+DOCTOR: Last, extinction and inattention — I’ll touch both sides of your body at the same time; tell me where you feel it.
+
+PATIENT: I only felt it on the left when you did both.
+
+DOCTOR: That suggests some neglect on the right side. Based on the NIH Stroke Scale, your score is approximately 9, which indicates a moderate stroke. We need to move quickly to get imaging and consider clot-busting medication if you’re eligible.
+
+PATIENT: Okay, let’s do it.
+
+DOCTOR: We’ll get you to the CT scanner right away and notify the stroke team.
